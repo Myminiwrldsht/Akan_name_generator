@@ -16,7 +16,7 @@ These "day names" have further meanings concerning the soul and character of the
 - Role: Software Development Student
 ---
 ```md id="fix2" 
-##Setup Instructions
+## Setup Instructions
 
 To run this project locally;
 
