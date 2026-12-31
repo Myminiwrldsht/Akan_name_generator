@@ -42,7 +42,7 @@ git clone https://github.com/Myminiwrldsht/Akan_name_generator.git
 | User does not select gender | empty | Alert: "Please select a valid gender" |
   
 ---
-##Technologies Used
+## Technologies Used
 
 - HTML5
 - CSS3
