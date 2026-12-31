@@ -1,11 +1,8 @@
 # Akan_name_generator
-
-## Project Name
-
-Akan Name Generator
 --- 
 
 ## Project Description
+---
 
 This is a simple web application that calculates the day of the week a user was born and assigns them an Akan name based on their gender.
 These "day names" have further meanings concerning the soul and character of the person. Middle names have considerably more variety and can refer to their birth order, twin status, or an ancestor's middle name.
@@ -14,6 +11,7 @@ These "day names" have further meanings concerning the soul and character of the
 ---
 
 ## Author Information
+---
 
 - Name: Lakeisha Maya
 - Location: Kenya
@@ -37,7 +35,7 @@ git clone https://github.com/Myminiwrldsht/Akan_name_generator.git
 ---
 
 ## BDD (Behaviour-Driven Development)
-
+---
 
 | Behavior | Input | Output |
 |----------|-------|--------|
@@ -56,7 +54,7 @@ git clone https://github.com/Myminiwrldsht/Akan_name_generator.git
 ---
 
 ## Contact Information
-
+---
 For questions on feedback:
  - Email: lakeishamaya46@gmail.com 
  - GitHub: https://github.com/Myminiwrldsht
@@ -64,7 +62,7 @@ For questions on feedback:
 ---
 
  ## Licence and Copyright
-
+---
  © 2026 Lakeisha Maya. All rights reserved.
 
  This project was created for educational purposes only.  
